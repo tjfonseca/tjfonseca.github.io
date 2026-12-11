@@ -61,7 +61,7 @@ The second <i>Semana de Encontros Aritméticos</i> will take place in Campinas-S
 	<span id="mail">tfonseca at unicamp.br</span>
 </p> 
 
-IMECC - Unicamp <br>
+IMECC–Unicamp <br>
 Departamento de matemática <br>
 Rua Sérgio Buarque de Holanda, 651, Cidade Universitária <br>
 13083-859 Campinas-SP, Brazil <br>
