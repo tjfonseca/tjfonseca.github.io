@@ -7,7 +7,7 @@ permalink: /teaching/algebraic-geometry/
 Graduate course MM461 – Geometria Algébrica II, taught at IMECC–Unicamp in the second semester of 2026.
 
 <p align="justify">
-The <a href="https://www.dac.unicamp.br/portal/caderno-de-horarios/2024/2/S/P/IMECC/MM461" target="_blank">official syllabus</a> of MM461 is an introduction to sheaves and sheaf cohomology on algebraic varieties. In practice, the course was a first course on schemes, following Vakil's <i>The Rising Sea</i>, from the functor of points up to the Riemann–Roch theorem for curves.
+The <a href="https://www.dac.unicamp.br/portal/caderno-de-horarios/2026/2/S/P/IMECC/MM461" target="_blank">official syllabus</a> of MM461 is an introduction to sheaves and sheaf cohomology on algebraic varieties. In practice, the course was a first course on schemes, following Vakil's <i>The Rising Sea</i>, from the functor of points up to the Riemann–Roch theorem for curves.
 </p>
 
 <h2>Contents</h2>
