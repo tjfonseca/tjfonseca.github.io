@@ -66,4 +66,4 @@ Departamento de matemática <br>
 Rua Sérgio Buarque de Holanda, 651, Cidade Universitária <br>
 13083-859 Campinas-SP, Brazil <br>
 
-<p class="last-update">Last update: 11 December 2026</p>
+<p class="last-update">Last update: {{ site.time | date: "%-d %B %Y" }}</p>
