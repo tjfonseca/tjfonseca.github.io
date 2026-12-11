@@ -4,7 +4,7 @@ title: Introdução à topologia algébrica
 permalink: /teaching/topalg/
 ---
 
-Ter, Qui - 10:00 às 12:00, Sala 224. Ementa: [MM447](https://www.ime.unicamp.br/mm447).
+Ter, Qui – 10:00 às 12:00, Sala 224. Ementa: [MM447](https://www.ime.unicamp.br/mm447).
 
 <h2>Avaliação</h2>
 

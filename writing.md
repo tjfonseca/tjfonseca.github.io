@@ -7,7 +7,7 @@ permalink: /writing/
 Some mathematical notes and slides, in English or Portuguese:
 
 - [Fórmula integral de Cauchy e o teorema fundamental da álgebra](/assets/documents/cauchy.pdf). *Notes for a lecture given in April 2026 at Unicamp.*
-- [A motivic approach to the Gross-Zagier conjecture](/assets/documents/montpellier-2026.pdf). *Slides for a talk given in January 2026 at Montpellier.*
+- [A motivic approach to the Gross–Zagier conjecture](/assets/documents/montpellier-2026.pdf). *Slides for a talk given in January 2026 at Montpellier.*
 - [Como calcular trilhões de dígitos de $\pi$ usando apenas papel, caneta e um supercomputador](/assets/documents/pi.pdf). *Slides for a talk given in March 2026 at Unicamp.*
 - [O mapa de Mercator](/assets/documents/mercator.pdf). *Slides for a lecture given in November 2025 at Unicamp.*
 - [The geometry of $M_{1,3}$](/assets/documents/M13.pdf). *Notes for a talk given in June 2025 at Unicamp.*

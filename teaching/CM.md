@@ -9,7 +9,7 @@ This undergraduate minicourse was offered as part of the [Brazilian Algebra Meet
 <h2>Resumo</h2>
 
 <p align = "justify">
-O teorema de Kronecker--Weber afirma que todo número algébrico de grupo de Galois abeliano pode ser escrito em termos de raízes da unidade. Por exemplo:
+O teorema de Kronecker–Weber afirma que todo número algébrico de grupo de Galois abeliano pode ser escrito em termos de raízes da unidade. Por exemplo:
     \[
         \sqrt{5} = e^{2\pi i/5}-e^{4\pi i/5} -e^{6\pi i/5} + e^{8\pi i/5}.
     \]
@@ -31,20 +31,15 @@ O objetivo deste minicurso é apresentar alguns aspectos da teoria clássica de 
 
 - Armand Borel et al. *Seminar on Complex Multiplication*. Vol. 21. Lecture
 Notes in Mathematics. Berlin, Heidelberg: Springer-Verlag, 1966.
-- David A. Cox. *Primes of the Form \(x^2 + ny^2\): Fermat, Class Field The-
-ory, and Complex Multiplication*. Pure and Applied Mathematics: A Wiley
+- David A. Cox. *Primes of the Form \(x^2 + ny^2\): Fermat, Class Field Theory, and Complex Multiplication*. Pure and Applied Mathematics: A Wiley
 Series of Texts, Monographs and Tracts. New York: John Wiley & Sons,
 1989.
-- Reinhard Schertz. *Complex Multiplication*. Vol. 15. New Mathematical Mo-
-nographs. Cambridge: Cambridge University Press, 2010.
-- Jean-Pierre Serre. *A Course in Arithmetic*. Vol. 7. Graduate Texts in Mathe-
-matics. New York: Springer-Verlag, 1973.
-- Jean-Pierre Serre. *Complex Multiplication*. Em: *Algebraic Number The-
-ory*. Ed. por J. W. S. Cassels e A. Fr¨ohlich. London: Academic Press, 1967.
+- Reinhard Schertz. *Complex Multiplication*. Vol. 15. New Mathematical Monographs. Cambridge: Cambridge University Press, 2010.
+- Jean-Pierre Serre. *A Course in Arithmetic*. Vol. 7. Graduate Texts in Mathematics. New York: Springer-Verlag, 1973.
+- Jean-Pierre Serre. *Complex Multiplication*. Em: *Algebraic Number Theory*. Ed. por J. W. S. Cassels e A. Fr¨ohlich. London: Academic Press, 1967.
 Cap. 13, pp. 292–296.
 - Joseph H. Silverman. *Advanced Topics in the Arithmetic of Elliptic Curves*.
 Vol. 151. Graduate Texts in Mathematics. New York: Springer-Verlag, 1994.
 - Don Zagier. *Elliptic Modular Forms and Their Applications*. Em: *The
 1-2-3 of Modular Forms: Lectures at a Summer School in Nordfjordeid,
-Norway*. Ed. por Jan Hendrik Bruinier et al. Universitext. Berlin, Heidel-
-berg: Springer-Verlag, 2008, pp. 1–103.
+Norway*. Ed. por Jan Hendrik Bruinier et al. Universitext. Berlin, Heidelberg: Springer-Verlag, 2008, pp. 1–103.
