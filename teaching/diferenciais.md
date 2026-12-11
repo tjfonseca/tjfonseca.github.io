@@ -4,7 +4,7 @@ title: Diferenciais em anéis comutativos
 permalink: /teaching/diferenciais/
 ---
 
-This undergraduate minicourse was offered as part of the [2023 Summer School Programme](https://www.icmc.usp.br/eventos/5971-programa-de-verao-em-matematica-2023) at ICMC-USP, São Carlos.
+This undergraduate minicourse was offered as part of the [2023 Summer School Programme](https://www.icmc.usp.br/eventos/5971-programa-de-verao-em-matematica-2023) at ICMC–USP, São Carlos.
 
 <h2>Resumo</h2>
 

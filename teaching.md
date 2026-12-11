@@ -13,7 +13,7 @@ Teaching material from some past (mini)courses:
 
 - [Algebraic Geometry](/teaching/algebraic-geometry/) (MM461), 2nd semester of 2026, IMECC–Unicamp, Campinas.
 
-- [Extensões abelianas de corpos quadráticos imaginários](/teaching/CM/), XXVIII Escola de Álgebra, 2026, ICMC-USP, São Carlos.
+- [Extensões abelianas de corpos quadráticos imaginários](/teaching/CM/), XXVIII Escola de Álgebra, 2026, ICMC–USP, São Carlos.
 
 - [Variáveis Complexas](/teaching/variaveis-complexas/) (MM413), 1º semestre de 2026, IMECC–Unicamp, Campinas.
 
@@ -21,7 +21,7 @@ Teaching material from some past (mini)courses:
 
 - [Teoria Aritmética dos Números](/teaching/aritmetica/) (MA553), 2º semestre de 2024, IMECC–Unicamp, Campinas.
 
-- [Diferenciais em anéis comutativos](/teaching/diferenciais/), Verão 2023, ICMC-USP, São Carlos.
+- [Diferenciais em anéis comutativos](/teaching/diferenciais/), Verão 2023, ICMC–USP, São Carlos.
 
 - [Introduction to Hodge Theory](https://nilsmatthes.github.io/Hodge21.html) (with Nils Matthes), Trinity term 2021, Oxford. 
 
