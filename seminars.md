@@ -9,7 +9,7 @@ Current:
 
 Past:
 
-- Hodge Theory seminar (2022), IMECC-Unicamp, Campinas.
+- Hodge Theory seminar (2022), IMECC–Unicamp, Campinas.
 
 - I helped to organise the <a href="https://w3.impa.br/~hossein/GADEPs/GADEPs.html" target="_blank">GADEPs seminar</a> (Geometry, Arithmetic, and Differential Equations of Periods) hosted at <a href="https://impa.br/" target="_blank">IMPA</a>.
 

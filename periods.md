@@ -60,5 +60,5 @@ This is the webpage of the research project <i>Periods and Algebraicity</i> supp
 <h3 class="pub-section">Outreach</h3>
 
 
-- T. J. Fonseca - [Como calcular trilhões de dígitos de π usando apenas papel, caneta e um supercomputador](https://tjfonseca.github.io/assets/documents/pi.pdf) (slides). Seminário Bolachinha, IMECC-Unicamp, 10/03/2026.
+- T. J. Fonseca - [Como calcular trilhões de dígitos de π usando apenas papel, caneta e um supercomputador](https://tjfonseca.github.io/assets/documents/pi.pdf) (slides). Seminário Bolachinha, IMECC–Unicamp, 10/03/2026.
 - Izabella Calais Fernandes - [Números congruentes e a conjectura BSD](../assets/documents/calais-senic.pdf). Won the [top prize at the 2nd Semana Nacional de Iniciação Científica (II SENIC-SBM)](https://www.ime.unicamp.br/destaques/aluna-imecc-conquista-premio-nacional-iniciacao-cientifica).
