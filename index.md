@@ -19,7 +19,7 @@ layout: home
 
 <p>I work in the areas of Number Theory and Algebraic Geometry, mainly on questions involving periods of algebraic varieties and their differential equations, modular forms, transcendence, and algebraicity.</p>
 
-<p>I did my PhD at the <a href="https://www.imo.universite-paris-saclay.fr/fr/" target="_blank">LMO - Université Paris-Saclay</a>, under the supervision of <a href="https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil.html" target="_blank">Jean-Benoît Bost</a>, and I was a postdoc at the <a href="https://www.mpim-bonn.mpg.de/" target="_blank">MPIM - Bonn</a> and at the <a href="https://www.maths.ox.ac.uk/" target="_blank">MI - University of Oxford</a>, working with <a href="https://www.maths.ox.ac.uk/people/francis.brown" target="_blank">Francis Brown</a>.</p>
+<p>I did my PhD at the <a href="https://www.imo.universite-paris-saclay.fr/fr/" target="_blank">LMO–Université Paris-Saclay</a>, under the supervision of <a href="https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil.html" target="_blank">Jean-Benoît Bost</a>, and I was a postdoc at the <a href="https://www.mpim-bonn.mpg.de/" target="_blank">MPIM–Bonn</a> and at the <a href="https://www.maths.ox.ac.uk/" target="_blank">MI–University of Oxford</a>, working with <a href="https://www.maths.ox.ac.uk/people/francis.brown" target="_blank">Francis Brown</a>.</p>
 
 {% include profile-links.html %}
 
