@@ -11,6 +11,8 @@ You can find the undegraduate and graduate courses I'm currently teaching at Uni
 
 Teaching material from some past (mini)courses:
 
+- [Algebraic Geometry](/teaching/algebraic-geometry/) (MM461), 2nd semester of 2026, IMECC-Unicamp, Campinas.
+
 - [Extensões abelianas de corpos quadráticos imaginários](/teaching/CM/), XXVIII Escola de Álgebra, 2026, ICMC-USP, São Carlos.
 
 - [Variáveis Complexas](/teaching/variaveis-complexas/) (MM413), 1º semestre de 2026, IMECC-Unicamp, Campinas.
